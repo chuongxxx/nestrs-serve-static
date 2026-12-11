@@ -1,0 +1,19 @@
+[package]
+name = "nestrs-serve-static"
+version = "0.1.2"
+edition = "2024"
+description = "Rust port of @nestjs/serve-static backed by Rust static file services."
+license = "MIT"
+exclude = ["target/", "target-*/", "*-upstream/", "**/target/", "**/target-*/"]
+readme = "README.md"
+repository = "https://github.com/nestrust/nestrs-serve-static"
+homepage = "https://github.com/nestrust/nestrs-serve-static"
+documentation = "https://docs.rs/nestrs-serve-static"
+
+[lib]
+name = "serve_static"
+
+[dependencies]
+actix-files = "0.6"
+regex = "1"
+tower-http = { version = "0.6", default-features = false, features = ["fs"] }
