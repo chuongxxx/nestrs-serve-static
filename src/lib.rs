@@ -26,3 +26,6 @@ pub use serve_static_constants::{
 pub use serve_static_module::{DynamicModule, Provider, ProviderKind, ServeStaticModule};
 pub use serve_static_providers::{LoaderProvider, serveStaticProviders};
 pub use utils::{isRouteExcluded, validateGlobalPrefix, validatePath};
+
+mod native;
+pub use native::{NativeServeStatic, NativeServeStaticModule, NativeServeStaticOptions};
